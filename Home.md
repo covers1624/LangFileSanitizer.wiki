@@ -18,7 +18,7 @@ java -jar LangFileSanitizer.jar --lang lang --out out --remap remap.cfg
 
 #Remapping
 LangFileSanitizer allows you to remap specific keys based on a remap.cfg file.
-Note, you must first apply the remap manually to your en_US lang file.
+Note, The remapper will apply to all lang files including the template.
 
 Syntax:
 ```
