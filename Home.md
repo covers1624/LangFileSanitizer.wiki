@@ -11,3 +11,16 @@ The basic principal the program runs by is say you have modified your en_US lang
 --out  Specifies the relative directory to place sanitized files. Can be an absolute path.
 --remap  Specifies the relative directory to find a remapping file. Can be an absolute path. Can be null.
 ```
+Example:
+```
+java -jar LangFileSanitizer.jar --lang lang --out out --remap remap.cfg
+```
+
+#Remapping
+LangFileSanitizer allows you to remap specific keys based on a remap.cfg file.
+Note, you must first apply the remap manually to your en_US lang file.
+
+Syntax:
+```
+some.random.old.key=some.randon.new.key
+```
